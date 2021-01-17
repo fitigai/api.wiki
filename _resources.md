@@ -1,4 +1,6 @@
-### Articles
+# Articles
+
+### Authentication
 
 - https://andrejgajdos.com/authenticating-users-in-single-page-applications-using-node-passport-react-and-redux/
 - https://github.com/krissnawat/nodejs-restapi/tree/ep-12
