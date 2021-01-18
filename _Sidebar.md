@@ -5,3 +5,4 @@
   - [Ping](https://github.com/fitigai/api/wiki/3.1-Ping)
   - [Authentication](https://github.com/fitigai/api/wiki/3.2-Authentication)
   - [Users](https://github.com/fitigai/api/wiki/3.3-Users)
+  - [Exercises](https://github.com/fitigai/api/wiki/3.4-Exercises)
